@@ -1,0 +1,12 @@
+[
+    { "id": "fastLen", "name": "Fast EMA", "type": "int", "defval": 21, "min": 2, "max": 200 },
+    { "id": "slowLen", "name": "Slow EMA", "type": "int", "defval": 50, "min": 5, "max": 500 },
+    { "id": "flowLen", "name": "Buyer/Seller lookback", "type": "int", "defval": 14, "min": 3, "max": 200 },
+    { "id": "volLen", "name": "Volume average length", "type": "int", "defval": 20, "min": 5, "max": 200 },
+    { "id": "volMult", "name": "Volume spike multiplier", "type": "float", "defval": 1.3, "min": 0.5, "max": 5 },
+    { "id": "buyThresh", "name": "Buyer % needed for BUY", "type": "int", "defval": 55, "min": 50, "max": 90 },
+    { "id": "sellThresh", "name": "Seller % needed for SELL", "type": "int", "defval": 55, "min": 50, "max": 90 },
+    { "id": "rsiLen", "name": "RSI length", "type": "int", "defval": 14, "min": 2, "max": 100 },
+    { "id": "buyColor", "name": "Buy colour", "type": "color", "defval": "#26A69A", "tab": "style" },
+    { "id": "sellColor", "name": "Sell colour", "type": "color", "defval": "#EF5350", "tab": "style" }
+]
